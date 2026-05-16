@@ -13,13 +13,12 @@ return new class extends Migration
     {
         Schema::create('sales', function (Blueprint $table) {
             $table->id();
-            $table->string('product_name');
-            $table->string('category');
-            $table->decimal('price', 15, 2);
-            $table->integer('quantity');
-            $table->decimal('total', 15, 2);
-            $table->dateTime('sale_date');
-            $table->timestamps();
+            $table->string('tanggal', 512)->nullable();
+            $table->string('produk', 512)->nullable();
+            $table->string('kategori', 512)->nullable();
+            $table->integer('jumlah')->nullable();
+            $table->integer('harga')->nullable();
+            $table->integer('total')->nullable();
         });
     }
 
